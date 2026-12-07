@@ -75,7 +75,7 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
       </ul>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,sqlite,html,css,js" alt="Technologies">
-      <p><a href="https://github.com/NideaAron/BoardingFinder">↗ Explore Repository</a></p>
+      <p><a href="https://github.com/eyronnX420/BoardingFinder">↗ Explore Repository</a></p>
       <sub>PERSONAL PROJECT</sub>
     </td>
   </tr>
@@ -96,7 +96,7 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
       <p>
         <a href="https://nideaaron.github.io/Valorant-Training-Aim/">↗ Play Game</a>
         &nbsp; · &nbsp;
-        <a href="https://github.com/NideaAron/Valorant-Training-Aim">View Repository</a>
+        <a href="https://github.com/eyronnX420/Valorant-Training-Aim">View Repository</a>
       </p>
       <sub>PERSONAL PROJECT</sub>
     </td>
@@ -112,13 +112,13 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=NideaAron&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=eyronnX420&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NideaAron&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=eyronnX420&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=NideaAron&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+<img src="https://streak-stats.demolab.com?user=eyronnX420&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 
 </div>
 
