@@ -1,15 +1,11 @@
- <div align="center">
+
+<div align="center">
 
 <img src="banner.gif" width="50%" alt="Animated Banner">
-
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=ARON%20NIDEA&fontSize=38&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
 </div>
-
-
-
-
 
 ### Information Technology Student
 
@@ -59,7 +55,11 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
       </ul>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,postgres,html,css,js" alt="Technologies">
-      <p><a href="https://github.com/AnthonyBaldoza/Makati-Home-Ville-Capstone">↗ Explore Repository</a></p>
+      <p>
+        <a href="https://github.com/AnthonyBaldoza/Makati-Home-Ville-Capstone">
+          <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
+        </a>
+      </p>
       <sub>GROUP CAPSTONE PROJECT</sub>
     </td>
     <td width="50%" valign="top">
@@ -75,7 +75,11 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
       </ul>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,sqlite,html,css,js" alt="Technologies">
-      <p><a href="https://github.com/eyronnX420/BoardingFinder">↗ Explore Repository</a></p>
+      <p>
+        <a href="https://github.com/eyronnX420/BoardingFinder">
+          <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
+        </a>
+      </p>
       <sub>PERSONAL PROJECT</sub>
     </td>
   </tr>
@@ -94,9 +98,13 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=html,css,js,threejs" alt="Technologies">
       <p>
-        <a href="https://nideaaron.github.io/Valorant-Training-Aim/">↗ Play Game</a>
-        &nbsp; · &nbsp;
-        <a href="https://github.com/eyronnX420/Valorant-Training-Aim">View Repository</a>
+        <a href="https://eyronnx420.github.io/Valorant-Training-Aim/">
+          <img src="https://img.shields.io/badge/PLAY_GAME-FF4655?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Game">
+        </a>
+        &nbsp;
+        <a href="https://github.com/eyronnX420/Valorant-Training-Aim">
+          <img src="https://img.shields.io/badge/VIEW_REPOSITORY-24292F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository">
+        </a>
       </p>
       <sub>PERSONAL PROJECT</sub>
     </td>
@@ -104,9 +112,6 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 </table>
 
 ---
-
-
-
 
 ## 📊 GitHub Statistics
 
@@ -122,12 +127,9 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 
 </div>
 
-
-
 ---
 
 <div align="center">
-
 
 *Thanks for visiting my profile!*
 
