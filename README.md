@@ -22,9 +22,9 @@
 
 Hello! I'm Aron, a Bachelor of Science in Information Technology student interested in software development and web technologies.
 
-- 🔭 Currently working on: ____
-- 🌱 Currently learning: ____
-- 🎯 Goal: ____
+- 🔭 Currently working on: Makati Home Ville capstone project (Group 10)
+- 🌱 Currently learning: Supabase and PostgreSQL
+- 🎯 Goal: Become a full-stack web developer
 - ⚡ Working with Laravel and PHP, and exploring frontend development and database management
 
 ---
@@ -63,7 +63,7 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Role-based access</li>
       </ul>
       <p><b>My Role:</b> ____</p>
-      <p><b>Status:</b> Completed</p>
+      <p><b>Status:</b> In Progress</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,postgres,html,css,js" alt="Technologies">
       <p>
@@ -146,8 +146,8 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 
 ## 📫 Connect With Me
 
-<a href="mailto:aronnidea5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://www.linkedin.com/in/aronnidea5@gmail.com"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://nideaaron.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
 
 ---
