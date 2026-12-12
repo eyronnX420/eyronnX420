@@ -1,15 +1,14 @@
-
 <div align="center">
 
 <img src="banner.gif" width="50%" alt="Animated Banner">
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=ARON%20NIDEA&fontSize=38&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
-</div>
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=ARON%20NIDEA&fontSize=38&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
 
 ### Information Technology Student
 
-*Code. Learn. Build. Improve.*
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=20&pause=1000&color=7DD3FC&center=true&vCenter=true&width=435&lines=Code.+Learn.+Build.+Improve." alt="Typing SVG">
+
+<br>
 
 <a href="https://nideaaron.github.io/portfolio/">
   <img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=white" alt="View My Portfolio">
@@ -19,20 +18,30 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 Hello! I'm Aron, a Bachelor of Science in Information Technology student interested in software development and web technologies.
 
-- Currently learning and building web applications
-- Working with Laravel and PHP
-- Exploring frontend development and database management
-- Improving my programming skills through academic and personal projects
+- 🔭 Currently working on: ____
+- 🌱 Currently learning: ____
+- 🎯 Goal: ____
+- ⚡ Working with Laravel and PHP, and exploring frontend development and database management
 
-## Tech Stack
+---
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,git,github,vscode&theme=dark" alt="Technologies">
-</div>
+## 🛠️ Tech Stack
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,threejs&theme=dark" alt="Frontend">
+
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" alt="Backend">
+
+**Database**<br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase&theme=dark" alt="Database">
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools">
 
 ---
 
@@ -53,6 +62,8 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Facility reservations</li>
         <li>Role-based access</li>
       </ul>
+      <p><b>My Role:</b> ____</p>
+      <p><b>Status:</b> Completed</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,postgres,html,css,js" alt="Technologies">
       <p>
@@ -73,6 +84,8 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Interactive property map</li>
         <li>Administrator listing management</li>
       </ul>
+      <p><b>My Role:</b> Solo developer</p>
+      <p><b>Status:</b> ____</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,sqlite,html,css,js" alt="Technologies">
       <p>
@@ -95,6 +108,8 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Aim tracking and accuracy statistics</li>
         <li>Customizable training sessions</li>
       </ul>
+      <p><b>My Role:</b> Solo developer</p>
+      <p><b>Status:</b> ____</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=html,css,js,threejs" alt="Technologies">
       <p>
@@ -126,6 +141,14 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 <img src="https://streak-stats.demolab.com?user=eyronnX420&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 
 </div>
+
+---
+
+## 📫 Connect With Me
+
+<a href="mailto:aronnidea5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/aronnidea5@gmail.com"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://nideaaron.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
 
 ---
 
