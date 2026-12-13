@@ -93,7 +93,7 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
           <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
         </a>
       </p>
-      <sub>PERSONAL PROJECT</sub>
+      <sub>GROUP PROJECT</sub>
     </td>
   </tr>
   <tr>
