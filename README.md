@@ -62,7 +62,6 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Facility reservations</li>
         <li>Role-based access</li>
       </ul>
-      <p><b>My Role:</b> ____</p>
       <p><b>Status:</b> In Progress</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,postgres,html,css,js" alt="Technologies">
@@ -85,7 +84,6 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Administrator listing management</li>
       </ul>
       <p><b>My Role:</b> Solo developer</p>
-      <p><b>Status:</b> ____</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=php,laravel,sqlite,html,css,js" alt="Technologies">
       <p>
@@ -109,7 +107,6 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
         <li>Customizable training sessions</li>
       </ul>
       <p><b>My Role:</b> Solo developer</p>
-      <p><b>Status:</b> ____</p>
       <p><b>Built with</b></p>
       <img src="https://skillicons.dev/icons?i=html,css,js,threejs" alt="Technologies">
       <p>
