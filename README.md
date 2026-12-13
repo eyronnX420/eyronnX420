@@ -10,7 +10,7 @@
 
 <br>
 
-<a href="https://nideaaron.github.io/portfolio/">
+<a href="https://eyronnx420.github.io/portfolio/">
   <img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=white" alt="View My Portfolio">
 </a>
 
@@ -148,7 +148,7 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 
 <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://nideaaron.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
+<a href="https://eyronnx420.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
 
 ---
 
