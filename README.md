@@ -127,10 +127,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=eyronnX420&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=eyronnX420&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+<img width="46%" src="https://github-stats-extended.vercel.app/api?username=eyronnX420&show_icons=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=38BDF8&ring_color=38BDF8&border_color=30363D" alt="GitHub Stats">
+<img width="35.5%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=eyronnX420&layout=compact&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&border_color=30363D" alt="Top Languages">
 
-<img src="https://streak-stats.demolab.com?user=eyronnX420&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+<img width="82%" src="https://streak-stats.demolab.com?user=eyronnX420&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=38BDF8&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=8B949E" alt="GitHub Streak">
 
 </div>
 
@@ -140,7 +140,7 @@
 
 <a href="https://eyronnx420.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Portfolio"></a>
 <!-- Replace the placeholders, then delete this comment line and the closing line below
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"></a>
+<a href="mailto:aronnidea5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"></a>
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 -->
 
