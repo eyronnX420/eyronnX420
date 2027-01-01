@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.gif" width="50%" alt="Animated Banner">
+<img src="https://raw.githubusercontent.com/eyronnX420/eyronnX420/main/banner-small.gif" width="100%" alt="Animated Banner">
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=ARON%20NIDEA&fontSize=38&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
 
